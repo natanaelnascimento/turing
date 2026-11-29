@@ -1,0 +1,11 @@
+/target/
+/TURING/
+
+.DS_Store
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+nbproject/

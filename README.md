@@ -1,10 +1,18 @@
 # Turing
 
-Aplicativo desktop em Java Swing para gerenciar o acervo e a circulação de obras de uma biblioteca. Administradores podem cadastrar obras, autores, editoras, tipos de obra e usuários, registrar empréstimos e devoluções e acompanhar a disponibilidade de exemplares. Leitores podem consultar o acervo e acompanhar os próprios empréstimos.
+Aplicativo desktop em Java Swing para gerenciar o acervo e a circulação de obras de uma biblioteca. O Turing separa as rotinas de administração das consultas dos leitores: administradores mantêm o catálogo e os usuários, configuram as regras de empréstimo, registram retiradas e devoluções e acompanham a disponibilidade; leitores pesquisam o acervo e consultam os próprios empréstimos.
 
 O projeto foi desenvolvido em 2012 por Natanael Santos do Nascimento e Jonnatas Dias de Lima para a disciplina de Programação Orientada a Objetos do curso de Ciência da Computação da Universidade Federal de Sergipe (UFS), sob orientação do professor Alisson Linhares. Esta publicação tem como base a versão 1.1.1 do projeto acadêmico.
 
 ![Tela Ver obras com o catálogo de demonstração do Turing](docs/acervo.png)
+
+## Funcionalidades
+
+- Cadastro e manutenção de obras, autores, editoras, tipos de obra e usuários.
+- Consulta do acervo por título, descrição, editora ou ano, com detalhes e disponibilidade dos exemplares.
+- Registro de empréstimos com prazo de devolução e limite de obras configuráveis.
+- Registro de devoluções totais ou parciais e acompanhamento de empréstimos ativos e atrasados.
+- Acesso do leitor à própria lista de empréstimos e aos dados do acervo.
 
 ## Compilar e executar
 
